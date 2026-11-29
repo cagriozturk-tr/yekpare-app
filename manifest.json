@@ -1,0 +1,10 @@
+{
+  "name": "Yekpare",
+  "short_name": "Yekpare",
+  "description": "Randevu, müşteri, kasa ve ekip işleri tek uygulamada.",
+  "lang": "tr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F8FF",
+  "theme_color": "#1D6FE8"
+}
